@@ -1,4 +1,4 @@
-import { useState, ComponentType, SVGProps } from 'react'
+import { useState, type ComponentType, type SVGProps } from 'react'
 import * as Lucide from 'lucide-react'
 import './App.css'
 
